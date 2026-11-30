@@ -397,6 +397,12 @@ eBay 有 5 个能力：关键词搜索、店铺、评价、已售商品、商品
 }
 ```
 
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
+
 ## License
 
 MIT
